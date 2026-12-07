@@ -75,7 +75,7 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=gosei128&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gosei128&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gosei128E&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=gosei128&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
