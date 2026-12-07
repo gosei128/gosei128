@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=200&section=header&text=Hi%2C%20I'm%20Roni%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20Developer%20%C2%B7%20Full-Stack%20%26%20Mobile&descAlignY=58&descSize=18" alt="header" />
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=200&section=header&text=Hi%2C%20I'm%20Roni%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20Developer%20%C2%B7%20Full-Stack%20%26%20Mobile&descAlignY=58&descSize=18" alt="header" /> -->
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=Building+real+projects%2C+not+just+tutorials;Full-stack+%2B+mobile+developer;Learning+in+public+from+the+Philippines+%F0%9F%87%B5%F0%9F%87%AD;Open+to+freelance+small+business+tools" alt="Typing SVG" />
